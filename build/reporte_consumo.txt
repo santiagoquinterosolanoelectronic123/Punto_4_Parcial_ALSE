@@ -1,0 +1,8 @@
+REPORTE DE CONSUMO DE ENERGÍA - HOGAR INTELIGENTE
+=====================================
+
+Dispositivo              Consumo Total  
+----------------------------------------
+Lámpara LED                     30 Wh
+Aire Acondicionado             4500 Wh
+Sensor Temperatura                0 Wh

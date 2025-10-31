@@ -1,0 +1,2 @@
+/usr/bin/ar qc libDispositivo.a CMakeFiles/Dispositivo.dir/src/Dispositivo.cpp.o
+/usr/bin/ranlib libDispositivo.a

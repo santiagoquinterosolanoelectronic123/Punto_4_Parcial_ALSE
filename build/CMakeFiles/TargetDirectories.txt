@@ -1,0 +1,5 @@
+/home/sparks21825/ALSE_Long_E/ALSE_Parcial_Corte_II/build/CMakeFiles/Dispositivo.dir
+/home/sparks21825/ALSE_Long_E/ALSE_Parcial_Corte_II/build/CMakeFiles/DispositivoInteligente.dir
+/home/sparks21825/ALSE_Long_E/ALSE_Parcial_Corte_II/build/CMakeFiles/hogar_inteligente.dir
+/home/sparks21825/ALSE_Long_E/ALSE_Parcial_Corte_II/build/CMakeFiles/edit_cache.dir
+/home/sparks21825/ALSE_Long_E/ALSE_Parcial_Corte_II/build/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,2 @@
+/usr/bin/ar qc libDispositivoInteligente.a CMakeFiles/DispositivoInteligente.dir/src/DispositivoInteligente.cpp.o
+/usr/bin/ranlib libDispositivoInteligente.a

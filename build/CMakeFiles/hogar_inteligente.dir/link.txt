@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/hogar_inteligente.dir/src/main.cpp.o -o hogar_inteligente  libDispositivoInteligente.a libDispositivo.a 
